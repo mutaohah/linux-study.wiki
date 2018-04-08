@@ -6,7 +6,6 @@ ps -o pid pgid ppid comm
 
 关于 sigterm以及sigkill：
 SIGTERM vs. SIGKILL
-March 18, 2010 By Major Hayden 42 Comments
 
 Sending signals to processes using kill on a Unix system is not a new topic for most systems administrators, but I’ve been asked many times about the difference between kill and kill -9.
 
