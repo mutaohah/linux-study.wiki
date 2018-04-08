@@ -6,3 +6,4 @@ ps -o pid pgid ppid comm
 
 关于 sigterm以及sigkill：
 [sigterm vs sigkill](https://major.io/2010/03/18/sigterm-vs-sigkill/)
+大体意思就是：sigterm告诉进程要终止，但进程可以不做响应。 而sigkill是绕过原进程告诉init进程去kill原进程，除了僵尸进程以及不可被中断的进程都可以被kill掉。
